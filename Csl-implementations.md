@@ -9,6 +9,6 @@
 ## Applications
 
 * Mendeley
-* Zotero
 * pandoc
 * Papers2
+* Zotero
