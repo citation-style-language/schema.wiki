@@ -7,7 +7,7 @@
 * [citeproc-ruby](https://github.com/inukshuk/citeproc-ruby)
 * [citeproc-php](https://github.com/bdarcus/citeproc-rb/)
 
-## Applications
+## Applications with CSL Support
 
 ### CSL 1.0
 
