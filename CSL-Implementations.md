@@ -5,7 +5,7 @@
 * [citeproc-js](https://bitbucket.org/fbennett/citeproc-js/wiki/Home)
 * [citeproc-hs](http://hackage.haskell.org/package/citeproc-hs)
 * [citeproc-ruby](https://github.com/inukshuk/citeproc-ruby)
-* [citeproc-php](https://github.com/bdarcus/citeproc-rb/)
+* [citeproc-php](https://bitbucket.org/rjerome/citeproc-php)
 
 ## Applications with CSL Support
 
