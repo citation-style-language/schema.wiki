@@ -16,7 +16,9 @@
 * [Papers2](http://www.mekentosj.com/papers/) (proprietary CSL processor)
 * [Zotero](http://www.zotero.org/) (2.1 and up, through citeproc-js)
 
+
 ### Other
 
 * [Peaya](http://www.peaya.com/) (uses (customized?) CSL styles (in 0.8.1 format?)) 
 * [Sente](http://www.thirdstreetsoftware.com/) (can import CSL styles (in 0.8.1 format?), uses proprietary internal model, [info](http://www.thirdstreetsoftware.com/SenteUserManual/6.0/dokuwiki/doku.php?id=importing_csl_files))
+* [colwiz](http://www.colwiz.com/features.html#library_generatebib) (no mention of CSL anywhere, but that's what they seem to be using going by the screenshots)
