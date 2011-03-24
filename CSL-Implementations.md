@@ -15,6 +15,7 @@
 * [Pandoc](http://johnmacfarlane.net/pandoc/) (through citeproc-hs)
 * [Papers2](http://www.mekentosj.com/papers/) (proprietary CSL processor)
 * [Zotero](http://www.zotero.org/) (2.1 and up, through citeproc-js)
+* [Drupal Bibliography Module](http://drupal.org/project/biblio) (through citeproc-php)
 
 
 ### Other
