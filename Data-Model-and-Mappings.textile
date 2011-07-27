@@ -1,3 +1,5 @@
+To insure proper formatting across different CSL implementations, it is important that data is consistent. To that end, this is a table that shows data mappings.
+
 |_. CSL |_. Mendeley |_. Zotero |
 | title | title | title |
 | volume | volume | volume |
