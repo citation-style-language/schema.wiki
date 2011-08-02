@@ -1,0 +1,26 @@
+This is a CSL compatible data model, for use as JSON, or embedded in HTML5 as RDFa and/or microdata.
+
+h1. Usage
+
+| Type | RDFa 1.1 | JSON-LD |
+| Book | test | test |
+
+h1. Model
+
+h2. Types
+
+* @Article@
+    * @AcademicArticle@
+    * @NewsArticle@
+* @Book@
+
+h2. Simple Properties
+
+* @title@
+* @doi@
+
+h2. Contributor Properties
+
+* @creator@
+* @editor@
+
