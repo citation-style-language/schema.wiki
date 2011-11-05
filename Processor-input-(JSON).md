@@ -8,6 +8,7 @@ In order to come up with definitive naming conventions for CSL Processor input, 
 * noteIndex (properties)
 * ciationID
 * sortedItems
+* sortkeys (not sort-keys)
 
 ### Items
 
