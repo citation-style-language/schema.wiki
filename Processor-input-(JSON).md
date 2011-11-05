@@ -19,7 +19,7 @@ The valid items seem to distinguish between minus and underscore in that the min
 
 ### Names
 
-Both `non-dropping-particle' is really long; wouldn't it be easier to have `particle' and `dropping-particle' and `demote-particle'?
+Both `non-dropping-particle` is really long; wouldn't it be easier to have `particle` and `dropping-particle` and `demote-particle`?
 
 * isInstitution
 
