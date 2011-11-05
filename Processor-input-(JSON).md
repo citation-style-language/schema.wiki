@@ -50,6 +50,7 @@ Could then be written as:
       }
     }
 
+Also, in the Ruby implementation we're mapping `select`, `include`, `exclude`, `quash` to `all`, `any`, `none, and `skip`, respectively, as the first three directly correspond to list filters in Ruby. Since the citeproc-js manual describes the meaning of select, include, and exclude using exactly these terms (all, any, none), I wonder if they would not be the more intuitive choice in the first place.
 
 ### Bibliography Output
 
