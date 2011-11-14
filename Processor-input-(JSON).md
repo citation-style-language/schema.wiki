@@ -18,6 +18,8 @@ The valid items seem to distinguish between minus and underscore in that the min
 * journalAbbreviations
 * archive_location / archive-place
 
+Aside from Bruce: keep in mind the origin of the data schema, which is effectively a direct mapping of CSL terms. The intention of the term is indeed close to the assumption above: hyphens where to indicate subtyping (article-magazine), but also relations (container-title). By contrast, multiple word get separated by an underscore (motion_picture). I think that still makes sense for the original scope (CSL proper), but may need to be reconsidered for the data input format.
+
 ### Names
 
 Both `non-dropping-particle` is really long; wouldn't it be easier to have `particle` and `dropping-particle` and `demote-particle`?
