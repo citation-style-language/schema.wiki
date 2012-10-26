@@ -14,7 +14,7 @@ To ensure proper formatting across different CSL implementations, it is importan
 | DOI | DOI |  |
 | edition | Edition |  |
 | genre | Genre |  |
-| ISBN | ISBN (_or_ identifiers/isbn) |  |
+| ISBN | ISBN (_or_ identifiers/isbn?) |  |
 | issue | Issue |  |
 | note | Note |  |
 | number | Number _(for types Bill, Generic, Patent, Report, Working Paper)_ |  |
@@ -33,6 +33,7 @@ To ensure proper formatting across different CSL implementations, it is importan
 | volume | Series Volume |  |
 | volume | Volume | volume |
 
+_Entries for Mendeley based on http://support.mendeley.com/customer/portal/articles/364144-csl-type-mapping as of 2012-October-26._
 
 Tentative entries:
 
@@ -52,7 +53,6 @@ Tentative entries:
 | composer | | |
 | container | | |
 | container-author | | |
-| container-title | Publication  (_or possibly_ published_in) |  |
 | container-title-short | | |
 | dimensions | | |
 | director | | |
@@ -65,7 +65,7 @@ Tentative entries:
 | id | Id |  |
 | illustrator | | |
 | interviewer | | |
-| ISSN | ISSN (_or_ Identifiers/issn) |  |
+| ISSN | ISSN (_or_ Identifiers/issn?) |  |
 | issued | _a date based on:_ Year + Month + Day | |
 | journalAbbreviation | | |
 | jurisdiction | | |
