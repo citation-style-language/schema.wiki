@@ -36,5 +36,36 @@ Tentative entries:
 | URL | website |  |
 | version | revisionNumber |  |
 | volume | volume |  |
-
-
+| | advisor |  |
+| | applicationNumber |  |
+| | articleColumn |  |
+| | associatedDate |  |
+| | code |  |
+| | codeNumber |  |
+| | codeSection |  |
+| | codeVolume |  |
+| | committee |  |
+| | counsel |  |
+| | country |  |
+| | department |  |
+| | genre |  |
+| | institution |  |
+| | internationalAuthor |  |
+| | internationalNumber |  |
+| | internationalTitle |  |
+| | internationalUserType |  |
+| | lastUpdate |  |
+| | legalStatus |  |
+| | medium |  |
+| | originalPublication |  |
+| | owner |  |
+| | publicLawNumber |  |
+| | reprintEdition |  |
+| | reviewedArticle |  |
+| | sections |  |
+| | series |  |
+| | seriesNumber |  |
+| | session |  |
+| | sourceType |  |
+| | tags |  |
+| | userType |  |
