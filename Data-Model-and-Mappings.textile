@@ -3,3 +3,4 @@ To insure proper formatting across different CSL implementations, it is importan
 |_. CSL |_. Mendeley |_. Zotero |
 | title | title | title |
 | volume | volume | volume |
+| keywords | keywords | keywords |
