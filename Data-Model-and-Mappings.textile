@@ -31,7 +31,7 @@ Tentative entries:
 | publisher | publisher |  |
 | publisher-place | city |  |
 | title | title |  |
-| title-short | shortTitle |  |
+| title-short (_or_ shortTitle?) | shortTitle |  |
 | type | type |  |
 | URL | website |  |
 | version | revisionNumber |  |
