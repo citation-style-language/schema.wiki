@@ -23,7 +23,7 @@ Tentative entries:
 | ISSN | issn (_or_ identifiers/issn) |  |
 | issue | issue |  |
 | issued | _a date based on:_ year + month + day | |
-| keywords | keywords |  |
+| keyword | keywords |  |
 | language | language |  |
 | number-of-pages | length |  |
 | page | pages |  |
