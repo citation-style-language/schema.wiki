@@ -9,6 +9,7 @@ Tentative entries:
 
 |_. CSL |_. Mendeley |_. Zotero |
 | title-short | shortTitle |  |
+| issued | _a date based on:_ year + month + day | |
 | keywords | keywords | keywords |
 | abstract | abstract |  |
 | language | language |  |
