@@ -1,120 +1,101 @@
 To ensure proper formatting across different CSL implementations, it is important that data is consistent. To that end, this is a table that shows data mappings.
 
 |_. CSL |_. Mendeley |_. Zotero |
-| title | title | title |
-| volume | volume | volume |
+| abstract | Abstract |  |
+| accessed | Date Accessed |  |
+| chapter-number | Chapter |  |
+| container-title | Book _(for type Book Section)_ |  |
+| container-title | Encyclopedia _(for type Encyclopedia Article)_ |  |
+| container-title | Journal _(for type Journal Article)_ |  |
+| container-title | Proc. Title _(for type Conference Proceeding)_ |  |
+| container-title | Publication _(for types Bill, Book, Case, Computer Program, Film, Generic, Hearing, Magazine Article, Newspaper Article, Report, Statute, Television Broadcast, Thesis, Web Page)_ |  |
+| container-title | Series Title _(for type Working Paper)_ |  |
+| container-title | Source _(for type Patent)_ |  |
+| DOI | DOI |  |
+| edition | Edition |  |
+| genre | Genre |  |
+| ISBN | ISBN (_or_ identifiers/isbn) |  |
+| issue | Issue |  |
+| note | Note |  |
+| number | Number _(for types Bill, Generic, Patent, Report, Working Paper)_ |  |
+| number | Revision Number _(for types Book, Book Section, Case, Conference Proceedings, Encyclopedia Article, Film, Hearing, Journal Article, Magazine Article, Newspaper Article,  Television Broadcast, Thesis, Web Page)_ |  |
+| number | Statute Number _(for type Statute)_ |  |
+| number | Version _(for type Computer Program)_ |  |
+| page | Code Pages _(for type Bill)_ |  |
+| page | Pages _(for types other than Bill)_ |  |
+| publisher | Distributor _(for types Film, Television Broadcast)_ |  |
+| publisher | Issuer _(for type Patent)_ |  |
+| publisher | Legislative Body _(for type Bill)_ |  |
+| publisher | Publisher _(for types Book, Book Section, Case, Computer Program, Conference Proceedings, Encyclopedia Article, Generic, Hearing, Journal Article, Magazine Article, Newspaper Article, Report, Thesis, Web Page, Working Paper)_ |  |
+| publisher | Source _(for type Statute)_ |  |
+| publisher-place | City |  |
+| title | Title | title |
+| volume | Series Volume |  |
+| volume | Volume | volume |
 
 
 Tentative entries:
 
 |_. CSL |_. Mendeley |_. Zotero |
-| abstract | abstract |  |
-| accessed | dateAccessed |  |
-| author | authors |  |
-| chapter-number (_or possibly_ section) | chapter |  |
-| collection-editor | seriesEditor |  |
-| container-title | publication  (_or possibly_ published_in) |  |
-| DOI | doi |  |
-| edition | edition |  |
-| editor | editors |  |
-| genre | genre |  |
-| id | id |  |
-| ISBN | isbn (_or_ identifiers/isbn) |  |
-| ISSN | issn (_or_ identifiers/issn) |  |
-| issue | issue |  |
-| issued | _a date based on:_ year + month + day | |
-| keyword | keywords |  |
-| language | language |  |
-| number-of-pages | length |  |
-| page | pages |  |
-| PMCID | pmcid |  |
-| PMID | pmid |  |
-| publisher | publisher |  |
-| publisher-place | city |  |
-| title | title |  |
-| title-short (_or_ shortTitle?) | shortTitle |  |
-| type | type |  |
-| URL | website |  |
-| version | revisionNumber |  |
-| volume | volume |  |
-| | advisor |  |
-| | applicationNumber |  |
-| | articleColumn |  |
-| | associatedDate |  |
-| | code |  |
-| | codeNumber |  |
-| | codeSection |  |
-| | codeVolume |  |
-| | committee |  |
-| | counsel |  |
-| | country |  |
-| | department |  |
-| | institution |  |
-| | internationalAuthor |  |
-| | internationalNumber |  |
-| | internationalTitle |  |
-| | internationalUserType |  |
-| | lastUpdate |  |
-| | legalStatus |  |
-| | medium |  |
-| | originalPublication |  |
-| | owner |  |
-| | publicLawNumber |  |
-| | reprintEdition |  |
-| | reviewedArticle |  |
-| | sections |  |
-| | series |  |
-| | seriesNumber |  |
-| | session |  |
-| | sourceType |  |
-| | tags |  |
-| | userType |  |
 | annote | | |
 | archive | | |
 | archive_location | | |
 | archive-place | | |
+| author | Authors |  |
 | authority | | |
 | call-number | | |
-| chapter-number | | |
 | citation-label | | |
 | citation-number | | |
+| collection-editor | Series Editor |  |
 | collection-number | | |
 | collection-title | | |
 | composer | | |
 | container | | |
 | container-author | | |
+| container-title | Publication  (_or possibly_ published_in) |  |
 | container-title-short | | |
 | dimensions | | |
 | director | | |
+| editor | Editors |  |
 | editorial-director | | |
 | event | | |
 | event-date | | |
 | event-place | | |
 | first-reference-note-number | | |
+| id | Id |  |
 | illustrator | | |
 | interviewer | | |
+| ISSN | ISSN (_or_ Identifiers/issn) |  |
+| issued | _a date based on:_ Year + Month + Day | |
 | journalAbbreviation | | |
 | jurisdiction | | |
+| keyword | Keywords |  |
+| language | Language |  |
 | locator | | |
 | medium | | |
-| note | | |
 | number | | |
+| number-of-pages | Length |  |
 | number-of-volumes | | |
 | original-author | | |
 | original-date | | |
 | original-publisher | | |
 | original-publisher-place | | |
 | original-title | | |
-| page | | |
 | page-first | | |
+| PMCID | pmcid |  |
+| PMID | pmid |  |
 | recipient | | |
 | references | | |
 | reviewed-author | | |
 | reviewed-title | | |
 | scale | | |
 | section | | |
+| shortTitle (_or_ title-short?) |  |  |
 | source | | |
 | status | | |
 | submitted | | |
+| title-short (_or_ shortTitle?) |  |  |
 | translator | | |
+| type | Type |  |
+| URL | Website |  |
 | year-suffix | | |
