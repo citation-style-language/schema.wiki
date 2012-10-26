@@ -6,6 +6,7 @@ To insure proper formatting across different CSL implementations, it is importan
 
 
 Tentative entries:
+
 |_. CSL |_. Mendeley |_. Zotero |
 | title-short | shortTitle |  |
 | keywords | keywords | keywords |
