@@ -8,10 +8,33 @@ To insure proper formatting across different CSL implementations, it is importan
 Tentative entries:
 
 |_. CSL |_. Mendeley |_. Zotero |
-| title-short | shortTitle |  |
-| issued | _a date based on:_ year + month + day | |
-| keywords | keywords | keywords |
 | abstract | abstract |  |
+| accessed | dateAccessed |  |
+| author | authors |  |
+| chapter-number (_or possibly_ section) | chapter |  |
+| collection-editor | seriesEditor |  |
+| container-title | publication  (_or possibly_ published_in) |  |
+| DOI | doi |  |
+| edition | edition |  |
+| editor | editors |  |
+| id | id |  |
+| ISBN | isbn |  |
+| ISSN | issn |  |
+| issue | issue |  |
+| issued | _a date based on:_ year + month + day | |
+| keywords | keywords |  |
 | language | language |  |
+| number-of-pages | length |  |
+| page | pages |  |
+| PMCID | pmcid |  |
+| PMID | pmid |  |
+| publisher | publisher |  |
+| publisher-place | city |  |
+| title | title |  |
+| title-short" | shortTitle |  |
+| type | type |  |
+| URL | website |  |
+| version | revisionNumber |  |
+| volume | volume |  |
 
 
