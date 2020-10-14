@@ -3,19 +3,22 @@
 ## CSL 1.0 processors
 
 * [citeproc-js](https://bitbucket.org/fbennett/citeproc-js/wiki/Home)
-* [citeproc-hs](http://hackage.haskell.org/package/citeproc-hs)
+* [citeproc](https://github.com/jgm/citeproc)
+* [pandoc-citeproc](https://github.com/jgm/pandoc-citeproc) (deprecated)
+* [citeproc-hs](http://hackage.haskell.org/package/citeproc-hs) (deprecated)
 * [citeproc-ruby](https://github.com/inukshuk/citeproc-ruby)
-* [citeproc-php](https://bitbucket.org/rjerome/citeproc-php)
+* [citeproc-php](https://github.com/seboettg/citeproc-php)
 
 ## Applications with CSL Support
 
 ### CSL 1.0
 
 * [Mendeley](http://www.mendeley.com/) (0.9.8 and up, through citeproc-js)
-* [Pandoc](http://johnmacfarlane.net/pandoc/) (through citeproc-hs)
+* [Pandoc](http://johnmacfarlane.net/pandoc/) (through citeproc)
 * [Papers2](http://www.mekentosj.com/papers/) (proprietary CSL processor)
 * [Zotero](http://www.zotero.org/) (2.1 and up, through citeproc-js)
 * [Drupal Bibliography Module](http://drupal.org/project/biblio) (through citeproc-php)
+* [Zettlr](https://github.com/Zettlr/Zettlr) (through citeproc-js)
 
 
 ### Other
