@@ -2,7 +2,7 @@
 
 ## CSL 1.0 processors
 
-* [citeproc-js](https://bitbucket.org/fbennett/citeproc-js/wiki/Home)
+* [citeproc-js](https://github.com/Juris-M/citeproc-js)
 * [citeproc](https://github.com/jgm/citeproc)
 * [pandoc-citeproc](https://github.com/jgm/pandoc-citeproc) (deprecated)
 * [citeproc-hs](http://hackage.haskell.org/package/citeproc-hs) (deprecated)
